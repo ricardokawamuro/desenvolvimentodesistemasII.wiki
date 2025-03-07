@@ -26,3 +26,9 @@ Usabilidade: Interface intuitiva para facilitar o uso durante a direção. <br>
 Performance: Atualização em tempo real da disponibilidade de vagas. <br>
 Segurança: Proteção de dados do usuário e segurança das transações. <br>
 Confiabilidade: Informar com precisão a disponibilidade das vagas.
+
+Diagrama Casos De Uso Estacionar
+![diagrama](https://github.com/user-attachments/assets/7266a6bd-ab59-4b00-976b-960d855a1f8f)
+
+
+
