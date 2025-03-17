@@ -17,7 +17,7 @@ Atores: Motorista, Sistema Waze(ator de suporte, pois não tem objetivo próprio
 - Registrar avaliações <br><br>
 
 
-# 2.Casos De Uso Resumidos # <br><br>
+# 2.Casos De Uso Resumidos # 
 
 **1.Localizar estacionamento próximo** <br>
 **- Ator:** Motorista <br>
