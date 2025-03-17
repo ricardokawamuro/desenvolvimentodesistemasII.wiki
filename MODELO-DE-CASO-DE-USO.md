@@ -50,5 +50,7 @@ Atores: Motorista, Sistema Waze(ator de suporte, pois não tem objetivo próprio
 <br><br>
 
 # 3.Caso de uso Crítico #
+[sistema de indicaçao de estacionamento via Waze (2).xlsx](https://github.com/user-attachments/files/19291200/sistema.de.indicacao.de.estacionamento.via.Waze.2.xlsx)
+
 
 
