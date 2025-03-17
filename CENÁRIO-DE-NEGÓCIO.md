@@ -17,7 +17,8 @@ O sistema será uma extensão que se integrará ao Waze e permitirá aos usuári
 
 **4. Clientes, usuários e demais envolvidos/impactados com o produto** <br>
 Clientes: Motoristas que precisam encontrar vagas rapidamente. <br>
-Usuários: Motoristas e proprietários de estacionamentos. <br><br>
+Usuários: Motoristas e proprietários de estacionamentos. <br>
+Demais envolvidos: Empresas de estacionamento, parceiros tecnológicos(Waze e Google Maps) e autoridades municipais interessados na mobilidade urbana. <br><br>
 
 **5. Critérios de qualidade do produto** <br>
 Usabilidade: Interface intuitiva para facilitar o uso durante a direção. <br>
