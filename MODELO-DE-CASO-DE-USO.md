@@ -1,6 +1,6 @@
 # 1.Casos de uso de negócio por ator # 
 
-Atores: Motorista, Sistema de indicação de estacionamento(ator de suporte, pois não tem objetivo próprio, mas viabiliza os casos de uso) <br><br>
+Atores: Motorista, Sistema Waze(ator de suporte, pois não tem objetivo próprio, mas viabiliza os casos de uso) <br><br>
 
 **Motorista:** <br>
 - Localizar estacionamento próximo
@@ -9,7 +9,7 @@ Atores: Motorista, Sistema de indicação de estacionamento(ator de suporte, poi
 - Filtrar estacionamentos
 - Avaliar estacionamento <br><br>
 
-**Sistema de indicação** <br>
+**Sistema de Waze** <br>
 - Fornecer dados em tempo real
 - Processar reserva
 - Calcular e exibir Rotas
