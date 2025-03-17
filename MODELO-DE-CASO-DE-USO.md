@@ -47,5 +47,7 @@ Atores: Motorista, Sistema Waze(ator de suporte, pois não tem objetivo próprio
 **Sistema:** Exibe histórico de estacionamentos utilizados. <br>
 **Ator:** Seleciona estacionamento. <br>
 **Sistema:** Recebe e armazena avaliação.
+<br><br>
 
+# Caso de uso Crítico #
 
