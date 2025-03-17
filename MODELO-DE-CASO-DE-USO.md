@@ -1,1 +1,3 @@
-# Casos de uso de negócio por ator(cumprimento de metas do usurario) # 
+# 1.Casos de uso de negócio por ator # 
+
+atores principais: Motorista, Sistema de 
