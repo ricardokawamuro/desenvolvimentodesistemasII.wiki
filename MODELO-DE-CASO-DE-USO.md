@@ -49,5 +49,6 @@ Atores: Motorista, Sistema Waze(ator de suporte, pois não tem objetivo próprio
 **Sistema:** Recebe e armazena avaliação.
 <br><br>
 
-# Caso de uso Crítico #
+# 3.Caso de uso Crítico #
+
 
