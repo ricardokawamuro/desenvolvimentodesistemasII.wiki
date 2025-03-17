@@ -19,17 +19,17 @@ Atores: Motorista, Sistema de indicação de estacionamento(ator de suporte, poi
 
 # 2.Casos De Uso Resumidos # <br><br>
 
-**1.Localizar estacionamento próximo**
-**- Ator:** Motorista 
-**- Sistema:** Exibe opções de estacionamentos próximos com base na localização.
-**- Ator:** Seleciona o estacionamento desejado.
-**- Sistema:** Exibe detalhes do estacionamento.
+**1.Localizar estacionamento próximo** <br><br>
+**- Ator:** Motorista <br>
+**- Sistema:** Exibe opções de estacionamentos próximos com base na localização. <br>
+**- Ator:** Seleciona o estacionamento desejado. <br>
+**- Sistema:** Exibe detalhes do estacionamento. <br><br>
 
-**2.Reservar uma vaga**
-**- Ator:** Motorista
-**- Sistema:** Exibe vagas disponíveis para reserva.
-**- Ator:** Seleciona vaga.
-**- Sistema:** Confirma reserva e atualiza status da vaga.
+**2.Reservar uma vaga** <br><br>
+**- Ator:** Motorista <br>
+**- Sistema:** Exibe vagas disponíveis para reserva. <br>
+**- Ator:** Seleciona vaga. <br>
+**- Sistema:** Confirma reserva e atualiza status da vaga. <br><br>
 
 Obter direções até o estacionamento
 Ator: Motorista
