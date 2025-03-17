@@ -14,7 +14,38 @@ Atores: Motorista, Sistema de indicação de estacionamento(ator de suporte, poi
 - Processar reserva
 - Calcular e exibir Rotas
 - Aplicar filtros 
-- Registrar avaliações
+- Registrar avaliações <br><br>
 
+
+# 2.Casos De Uso Resumidos # <br><br>
+
+**1.Localizar estacionamento próximo**
+**- Ator:** Motorista 
+**- Sistema:** Exibe opções de estacionamentos próximos com base na localização.
+**- Ator:** Seleciona o estacionamento desejado.
+**- Sistema:** Exibe detalhes do estacionamento.
+
+**2.Reservar uma vaga**
+**- Ator:** Motorista
+**- Sistema:** Exibe vagas disponíveis para reserva.
+**- Ator:** Seleciona vaga.
+**- Sistema:** Confirma reserva e atualiza status da vaga.
+
+Obter direções até o estacionamento
+Ator: Motorista
+Sistema: Solicita rota até o estacionamento escolhido.
+Sistema: Exibe rota por meio do Waze.
+
+Filtrar estacionamentos
+Ator: Motorista
+Sistema: Exibe opções de filtros (preço, distância, segurança).
+Ator: Aplica filtros desejados.
+Sistema: Atualiza resultados com base nos filtros aplicados.
+
+Avaliar estacionamento
+Ator: Motorista
+Sistema: Exibe histórico de estacionamentos utilizados.
+Ator: Seleciona estacionamento.
+Sistema: Recebe e armazena avaliação.
 
 
