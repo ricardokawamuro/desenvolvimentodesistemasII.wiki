@@ -15,7 +15,7 @@ O sistema será uma extensão que se integrará ao Waze e permitirá aos usuári
 - Filtrar opções com base na proximidade, preço e segurança. <br>
 - Receber direções automáticas até a vaga escolhida. <br><br>
 
-**4. Clientes, usuários e demais envolvidos** <br>
+**4. Clientes, usuários e demais envolvidos/impactados com o produto** <br>
 Clientes: Motoristas que precisam encontrar vagas rapidamente. <br>
 Usuários: Motoristas e proprietários de estacionamentos. <br><br>
 
