@@ -8,7 +8,7 @@ Nos dias atuais, os motoristas enfrentam problemas para encontrar vagas de estac
 **2. Justificativa** <br>
 Ao criar um software integrado ao Waze que mostra vagas de estacionamento disponíveis,  acaba minimizando o tempo gasto na procura por vagas e ocupa os espaços que antes eram vagos, resultando em uma melhora na mobilidade urbana. Isso resulta em um benefício tanto para condutores quanto para os estabelecimentos. <br><br>
 
-**3. Descrição do produto de software** <br>
+**3. Descrição do produto de software que será produzido** <br>
 O sistema será uma extensão que se integrará ao Waze e permitirá aos usuários: <br>
 - Visualizar estacionamentos e vagas disponíveis em tempo real. <br>
 - Reservar vagas em estacionamentos parceiros. <br>
