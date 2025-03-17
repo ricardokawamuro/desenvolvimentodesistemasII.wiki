@@ -26,26 +26,26 @@ Atores: Motorista, Sistema de indicação de estacionamento(ator de suporte, poi
 **- Sistema:** Exibe detalhes do estacionamento. <br><br>
 
 **2.Reservar uma vaga** <br>
-** - Ator:** Motorista <br>
-** - Sistema:** Exibe vagas disponíveis para reserva. <br>
-** - Ator:** Seleciona vaga. <br>
-** - Sistema:** Confirma reserva e atualiza status da vaga. <br><br>
+**Ator:** Motorista <br>
+**Sistema:** Exibe vagas disponíveis para reserva. <br>
+**Ator:** Seleciona vaga. <br>
+**Sistema:** Confirma reserva e atualiza status da vaga. <br><br>
 
 **3.Obter direções até o estacionamento** <br>
-** - Ator:** Motorista <br>
-** - Sistema:** Solicita rota até o estacionamento escolhido. <br>
-** - Sistema:** Exibe rota por meio do Waze. <br><br>
+**Ator:** Motorista <br>
+**Sistema:** Solicita rota até o estacionamento escolhido. <br>
+**Sistema:** Exibe rota por meio do Waze. <br><br>
 
 **4.Filtrar estacionamentos** <br>
-** - Ator:** Motorista <br>
-** - Sistema:** Exibe opções de filtros (preço, distância, segurança). <br>
-** - Ator:** Aplica filtros desejados. <br>
-** - Sistema:** Atualiza resultados com base nos filtros aplicados. <br><br>
+**Ator:** Motorista <br>
+**Sistema:** Exibe opções de filtros (preço, distância, segurança). <br>
+**Ator:** Aplica filtros desejados. <br>
+**Sistema:** Atualiza resultados com base nos filtros aplicados. <br><br>
 
 **5.Avaliar estacionamento** <br>
-** - Ator:** Motorista <br>
-** - Sistema:** Exibe histórico de estacionamentos utilizados. <br>
-** - Ator:** Seleciona estacionamento. <br>
-** - Sistema:** Recebe e armazena avaliação.
+**Ator:** Motorista <br>
+**Sistema:** Exibe histórico de estacionamentos utilizados. <br>
+**Ator:** Seleciona estacionamento. <br>
+**Sistema:** Recebe e armazena avaliação.
 
 
