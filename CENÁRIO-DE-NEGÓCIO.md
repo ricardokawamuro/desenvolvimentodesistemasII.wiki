@@ -2,7 +2,7 @@
 
  <h1>Sistema de indicação de estacionamento via Waze</h1>
 
-1. O problema ou oportunidade percebida <br>
+**1. O problema ou oportunidade percebida** <br>
 Nos dias atuais, os motoristas enfrentam problemas para encontrar vagas de estacionamento nas cidades, pois é um processo demorado, que causa estresse e atrasos muitas das vezes. Por mais que os estacionamentos particulares tenham vagas disponíveis, devido a falta de informação ou visibilidade os condutores acabam não utilizando esses espaços. <br><br>
 
 2. Justificativa <br>
