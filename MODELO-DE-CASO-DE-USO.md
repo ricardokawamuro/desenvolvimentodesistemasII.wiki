@@ -9,7 +9,7 @@ Atores: Motorista, Sistema Waze(ator de suporte, pois não tem objetivo próprio
 - Filtrar estacionamentos
 - Avaliar estacionamento <br><br>
 
-**Sistema de Waze** <br>
+**Sistema Waze** <br>
 - Fornecer dados em tempo real
 - Processar reserva
 - Calcular e exibir Rotas
