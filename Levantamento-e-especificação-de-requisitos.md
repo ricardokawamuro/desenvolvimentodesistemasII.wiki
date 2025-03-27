@@ -71,6 +71,11 @@ O sistema deve ser modular, permitindo fácil atualização e evolução de func
 - Suporte a diferentes tipos de estacionamento (públicos, privados, rua)  
 - Suporte offline para rotas já geradas
 
+## Versões Futuras
+- Integração com sistemas de estacionamento inteligentes para liberação automática da cancela  
+- Parcerias com estabelecimentos comerciais para indicar vagas próximas de lojas conveniadas  
+- Notificações baseadas em aprendizado de máquina para sugerir melhores horários e regiões
+
 ---
 
 ## Regras de Negócio
@@ -91,8 +96,4 @@ O motorista pode cancelar a reserva até 5 minutos antes do horário previsto se
 
 ---
 
-## Versões Futuras
 
-- Integração com sistemas de estacionamento inteligentes para liberação automática da cancela  
-- Parcerias com estabelecimentos comerciais para indicar vagas próximas de lojas conveniadas  
-- Notificações baseadas em aprendizado de máquina para sugerir melhores horários e regiões
