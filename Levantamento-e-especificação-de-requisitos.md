@@ -1,6 +1,6 @@
 
 # TG3 - Levantamento e Especificação de Requisitos  
-**Sistema: Indicação de Estacionamento via Waze**  
+
 
 ---
 
