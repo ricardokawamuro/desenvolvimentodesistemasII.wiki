@@ -1,9 +1,6 @@
 
 # TG3 - Levantamento e Especificação de Requisitos  
 
-
----
-
 ## Requisitos Funcionais
 
 Os requisitos funcionais descrevem o que o sistema deve fazer em termos de funcionalidades específicas. A partir dos casos de uso e da modelagem de domínio, foram levantados os seguintes requisitos:
@@ -26,7 +23,8 @@ O sistema deve permitir que o motorista avalie o estacionamento após o uso, com
 6. **Visualização de Histórico de Vagas e Reservas**  
 O sistema deve mostrar ao usuário seu histórico de reservas e avaliações.
 
----
+<br> <br>
+
 
 ## Requisitos Não Funcionais
 
@@ -71,7 +69,7 @@ O sistema deve ser modular, permitindo fácil atualização e evolução de func
 - Suporte a diferentes tipos de estacionamento (públicos, privados, rua)  
 - Suporte offline para rotas já geradas
 
-## Versões Futuras
+### Versões Futuras
 - Integração com sistemas de estacionamento inteligentes para liberação automática da cancela  
 - Parcerias com estabelecimentos comerciais para indicar vagas próximas de lojas conveniadas  
 - Notificações baseadas em aprendizado de máquina para sugerir melhores horários e regiões
