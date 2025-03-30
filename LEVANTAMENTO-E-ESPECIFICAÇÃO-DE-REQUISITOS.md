@@ -1,5 +1,5 @@
 
-# TG3 - Levantamento e Especificação de Requisitos  
+# Levantamento e Especificação de Requisitos  
 
 ## Requisitos Funcionais
 
