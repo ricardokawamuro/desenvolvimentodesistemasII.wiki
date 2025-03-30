@@ -23,7 +23,7 @@ O sistema deve permitir que o motorista avalie o estacionamento após o uso, com
 6. **Visualização de Histórico de Vagas e Reservas**  
 O sistema deve mostrar ao usuário seu histórico de reservas e avaliações.
 
-<br> <br>
+<br> 
 
 
 ## Requisitos Não Funcionais
@@ -48,7 +48,7 @@ A infraestrutura deve suportar expansão do número de usuários e integrações
 6. **Manutenibilidade**  
 O sistema deve ser modular, permitindo fácil atualização e evolução de funcionalidades sem impacto em outras partes.
 
----
+<br> 
 
 ## Priorização dos Requisitos
 
@@ -74,7 +74,7 @@ O sistema deve ser modular, permitindo fácil atualização e evolução de func
 - Parcerias com estabelecimentos comerciais para indicar vagas próximas de lojas conveniadas  
 - Notificações baseadas em aprendizado de máquina para sugerir melhores horários e regiões
 
----
+<br> 
 
 ## Regras de Negócio
 
@@ -92,6 +92,6 @@ O usuário só pode avaliar um estacionamento após utilizá-lo. Avaliações an
 4. **Cancelamento de Reserva**  
 O motorista pode cancelar a reserva até 5 minutos antes do horário previsto sem penalidade.
 
----
+
 
 
