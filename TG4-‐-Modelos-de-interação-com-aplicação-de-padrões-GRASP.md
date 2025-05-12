@@ -58,4 +58,6 @@ Cada classe é responsável por um conjunto bem definido de tarefas, o que aumen
 
 **Justificativa:**  
 O sistema foi projetado para minimizar dependências entre componentes. Isso facilita alterações futuras, como substituir a API externa ou modificar a lógica de reserva, sem que o restante do sistema seja impactado. O baixo acoplamento aumenta a flexibilidade e a testabilidade do sistema.
+
+
 ---
