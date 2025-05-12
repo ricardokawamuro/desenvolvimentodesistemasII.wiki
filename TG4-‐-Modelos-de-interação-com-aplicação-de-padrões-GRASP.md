@@ -1,5 +1,10 @@
-# Aplicação de Padrões GRASP  
-**Sistema: Indicação de Estacionamento via Waze**
+# DIAGRAMA DE SEQUENCIA
+
+---
+
+<br>
+
+#GRASP
 
 ---
 
