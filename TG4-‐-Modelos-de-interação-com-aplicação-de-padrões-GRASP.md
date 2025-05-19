@@ -1,6 +1,7 @@
 # DIAGRAMA DE SEQUENCIA
 
-COLOCAR O DIAGRAMA AQUI
+![tg4 drawio](https://github.com/user-attachments/assets/2153ffba-eb4b-4419-a5f2-d20625b84737)
+
 ---
 
 <br>
