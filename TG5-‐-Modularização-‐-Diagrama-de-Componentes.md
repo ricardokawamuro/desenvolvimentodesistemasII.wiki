@@ -52,12 +52,6 @@ Esse módulo possibilita que:
 - Usuários publiquem avaliações e comentários sobre estacionamentos.
 - Consultem a reputação dos estacionamentos antes de escolher uma vaga.
 
-## API Backend → Integração com API Waze/Google Maps
-Permite que o sistema:
-- Obtenha rotas em tempo real até a vaga escolhida.
-- Calcule o tempo estimado de deslocamento, considerando trânsito.
-- Exiba no frontend informações de distância, tempo e melhor rota.
-
 ##  Módulo de Autenticação → Banco de Dados de Usuários
 É responsável por:
 - Verificar credenciais de login.
@@ -80,7 +74,7 @@ Permite:
 - Consultar avaliações e comentários anteriores feitos por outros usuários.
 - Armazenar histórico de feedbacks.
 
-## Módulo de Busca de Vagas → API Waze/Google Maps
+## Módulo de Busca de Vagas → API Waze
 Conexão responsável por:
 - Obter dados de localização, tempo de deslocamento e rotas.
 - Considerar condições de trânsito em tempo real.
