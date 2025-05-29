@@ -11,23 +11,6 @@ O **Frontend** (interface do usuário) se conecta com a **API Backend** para rea
 - Obter rotas até o estacionamento.
 Essa comunicação permite que o usuário interaja com todas as funcionalidades através de uma interface amigável.
 
-## API Backend → Banco de Dados de Usuários
-O backend acessa o **Banco de Dados de Usuários** para:
-- Gerenciar cadastro, login e informações pessoais.
-- Verificar permissões de acesso e autenticação.
-- Controlar dados como localização atual, e histórico do usuário.
-
-##  API Backend → Banco de Dados de Estacionamentos e Vagas
-É responsável por:
-- Consultar vagas disponíveis.
-- Atualizar status de vagas (livre, ocupada, reservada).
-- Gerenciar dados dos estacionamentos (endereço, preço, horário de funcionamento, quantidade de vagas, etc.).
-
-##  API Backend → Banco de Dados de Avaliações e Histórico
-Essa conexão permite:
-- Registrar avaliações feitas pelos usuários.
-- Consultar feedbacks de outros usuários.
-- Manter o histórico de reservas e ocupações.
 
 ##  API Backend → Serviço de Autenticação e Autorização
 Responsável por:
