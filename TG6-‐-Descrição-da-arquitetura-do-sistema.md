@@ -1,3 +1,3 @@
 # Diagrama de Pacotes
 
-![image](https://github.com/user-attachments/assets/4cd99588-1929-4dfd-a925-beefe167a3ce)
+![image](https://github.com/user-attachments/assets/e68afc2f-9521-4c4b-ae08-dccdafa75f68)
